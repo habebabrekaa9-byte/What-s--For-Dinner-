@@ -1,0 +1,208 @@
+
+ img{
+      width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.navbar img{
+    width: 3rem;
+    height: 3rem;
+    border: 0.1rem solid var(--color-orange-500);
+    border-radius: 3rem;
+}
+.navbar .navbar-brand{
+    width: 3rem;
+    height: 3rem;
+    background-color:var(--color-orange-600);
+}
+.navbar .icons{
+    color:var(--color-gray-600) ;
+}
+.navbar .icons:hover{
+ color:var(--color-orange-500) ;
+ cursor: pointer;
+}
+/* Hero Section  */
+.Hero-Section{
+    background-color:var(--color-orange-50) ;
+    padding-bottom: 1rem;
+}
+.Hero-Section img{
+    height:550px ;
+}
+.Hero-Section .Hero-span :nth-child(1){
+    background-color:var(--color-green-100);
+    color:var(--color-green-600) ;
+}
+.Hero-Section .Hero-span :nth-child(2){
+    background-color:var(--color-blue-100);
+    color:var(--color-blue-600) ;
+}
+.Hero-Section .icons :nth-child(1),
+.Hero-Section .icons :nth-child(2){
+    color:var(--color-orange-600) ;
+    background-color: var(--color-orange-100);
+    width: 3rem;
+    height: 3rem;
+}
+.Hero-Section .icons :nth-child(1):hover,
+.Hero-Section .icons :nth-child(2):hover{
+    background-color: var(--color-orange-300); 
+    cursor: pointer;
+}
+.nav-link{
+    --bs-nav-link-color: var(--color-gray-500);
+}
+.nav-link:focus, .nav-link:hover {
+    --bs-nav-link-hover-color: var(--color-gray-700);
+    border-bottom: 0.1rem solid var(--color-orange-500);
+}
+.nav-pills {
+    --bs-border-radius:0rem;
+    --bs-nav-pills-link-active-color:#ff6500;
+    --bs-nav-pills-link-active-bg:#ffffff ;
+}
+.Hero-Section .m-auto{
+    width: 92%;
+}
+.Hero-Section .icon-number{
+    background-color: var(--color-orange-50);
+    border: 0.1 solid transparent;
+    border-radius: 1rem;
+}
+.Hero-Section .icon-number .m-2 i{
+    background-color:var(--color-orange-500) ;
+    width: 1.2rem;
+    height: 1.2rem;
+}
+.Hero-Section .icon-numbers .m-2 .icon{
+    background-color:var(--color-orange-500) ;
+    width: 3rem;
+    height: 3rem;
+}
+.Hero-Section .row .col-lg-6 .justify-content-between{
+    background-color: var(--color-gray-50);
+    width: 95%;
+}
+.Hero-Section .row .col-lg-6 .justify-content-between .fire{
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      color: var(--color-orange-600);
+      background-color: var(--color-orange-200);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.Hero-Section .row .col-lg-6 .justify-content-between .dumbbell{
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      color: var(--color-blue-600);
+      background-color: var(--color-blue-100);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.Hero-Section .row .col-lg-6 .justify-content-between .awn{
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      color: var(--color-yellow-400);
+      background-color: var(--color-yellow-100);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.Hero-Section .row .col-lg-6 .justify-content-between .droplet{
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      color: var(--color-red-600);
+      background-color: var(--color-red-100);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.Hero-Section .row .col-lg-6 .justify-content-between .seedling{
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      color: var(--color-green-700);
+      background-color: var(--color-green-100);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.Hero-Section .row .col-lg-6 .justify-content-between .cube{
+      width: 3rem;
+      height: 3rem;
+      border-radius: 1rem;
+      color: var(--color-pink-600);
+      background-color: var(--color-pink-100);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+}
+.Hero-Section .row .col-12 .icon-tips{
+       width: 1.2rem;
+      height: 1.2rem;
+      border-radius: 1rem;
+      color: var(--color-gray-50);
+      background-color: var(--color-yellow-600);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-size: 10px;
+}
+.Hero-Section .row .col-12 .p-3{
+    border: 0.1rem solid var(--color-yellow-50);
+    background-color:var(--color-yellow-50) ;
+    border-radius: 1rem;
+    box-shadow: -5px 0 1px var(--color-yellow-600);
+}
+.Hero-Section .btn{
+    border: 0.1rem solid linear-gradient(90deg, #ff6500, #fc392f);
+    background:linear-gradient(90deg, #ff6500, #fc392f);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 1rem;
+    box-shadow: 0rem 0.3rem 0.5rem var(--color-gray-200);
+    transition: all 0.2s ease;
+}
+.Hero-Section .btn:hover{
+     background:linear-gradient(90deg, #fc392f, #fc392f);
+   transform: scale(1.1);
+}
+.Hero-Section .reviews{
+    border: 0.1rem solid var(--color-gray-50);
+    padding: 0.5rem 0.5rem;
+    background-color:var(--color-gray-50) ;
+    border-radius: 3rem;
+    top: 1rem;
+    left: 1rem;
+}
+.Hero-Section .serving{
+    border: 0.1rem solid var(--color-gray-50);
+    padding: 0.5rem 0.5rem;
+    background-color:var(--color-gray-50) ;
+    border-radius: 1rem;
+   bottom: 1rem;
+   left: 1rem;
+   right: 1rem;
+  width: 90%;
+  
+}
+.Hero-Section .serving i{
+    font-size: 20px;
+}
